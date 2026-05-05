@@ -1,0 +1,17 @@
+node_modules/
+
+# Local development artifacts
+*.log
+frontend/build/
+coverage/
+
+# Local study notes and auxiliary documentation
+docs/
+
+# Local AI/editor assistant artifacts
+.sixth/
+.codex/
+.claude/
+.cursor/
+.aider*
+ai-notes/
